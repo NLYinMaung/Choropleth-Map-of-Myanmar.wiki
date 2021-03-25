@@ -1,5 +1,5 @@
 # 1. frm_LV_SRDTTS
-This window is designated to be the Main window in using this map tool.</br>
+This window is designated to be the Main window in using this map tool.\
 The sequence of user actions is imagined to follow each window which can be opened from this window.</b>
 First, the user opens this window. Then select the townships that they want to work with.</b>
 Then they commit these selected townships into _Committed Selections_ window.</br>
