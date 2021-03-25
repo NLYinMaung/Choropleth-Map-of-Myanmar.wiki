@@ -1,12 +1,12 @@
 # 1. frm_LV_SRDTTS
 This window is designated to be the Main window in using this map tool.\
-The sequence of user actions is imagined to follow each window which can be opened from this window.</b>
-First, the user opens this window. Then select the townships that they want to work with.</b>
-Then they commit these selected townships into _Committed Selections_ window.</br>
-After these selected townships were committed to a list, they can be exported onto the WorkSheet as a table.</br>
-Then the user can fill up each township's data beside a corresponding township.</br>
-After that, this filled-up table can be imported back from the _Exported Tables_ window's _Import_ button.</br>
-Once, _Import_ is successful, the user can see the township shapes corresponding to the township names in the table colored according to the data, he/she entered into the WorkSheet table.</br>
+The sequence of user actions is imagined to follow each window which can be opened from this window.\
+First, the user opens this window. Then select the townships that they want to work with.\
+Then they commit these selected townships into _Committed Selections_ window.\
+After these selected townships were committed to a list, they can be exported onto the WorkSheet as a table.\
+Then the user can fill up each township's data beside a corresponding township.\
+After that, this filled-up table can be imported back from the _Exported Tables_ window's _Import_ button.\
+Once, _Import_ is successful, the user can see the township shapes corresponding to the township names in the table colored according to the data, he/she entered into the WorkSheet table.\
 
 ## 1.1. Basic Information
 Currently, this window can be called up called up using the shortcut key F12.</br>
