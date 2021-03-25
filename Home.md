@@ -11,7 +11,7 @@ Currently, this window can be called up called up using the shortcut key F12.</b
 Main function: is to list all 330 townships under their own respective Districts under each State/Division in Myanmar.</br>
 Other functions: will be explained under the explanation for each control.</br>
 ![SRDTTS](images/SRDTTS.png)</br>
-
+![](/images/SRDTTS.png)
 ##### 1.2. List of Controls:
 ###### 1.2.1. ListView
 ![ListView](images/LV_SRDTTS.png)</br>
