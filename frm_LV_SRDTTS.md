@@ -9,32 +9,33 @@ After that, this filled-up table can be imported back from the _Exported Tables_
 Once, _Import_ is successful, the user can see the township shapes corresponding to the township names in the table colored according to the data, he/she entered into the WorkSheet table.
 
 ## 1.1. Basic Information
-Currently, this window can be called up using the shortcut key F12.</br>
-Main function: is to list all 330 townships under their own respective Districts under each State/Division in Myanmar.</br>
-Other functions: will be explained under the explanation for each control.</br>
+Currently, this window can be called up using the shortcut key F12.\
+Main function: is to list all 330 townships under their own respective Districts under each State/Division in Myanmar.\
+Other functions: will be explained under the explanation for each control.\
 <!-- ![SRDTTS](images/SRDTTS.png)</br> -->
-<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/SRDTTS.png" width="493" height="477"/> </br>
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/SRDTTS.png" width="493" height="477"/> 
 ## 1.2. List of Controls:
 ### 1.2.1. ListView
-<!-- ![ListView](images/LV_SRDTTS.png)</br> -->
-<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS.png" width="439" height="285"/></br>
+<!-- ![ListView](images/LV_SRDTTS.png)\ -->
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS.png" width="439" height="285"/>
 <!-- <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS.png" width="600" height="500"/> -->
-This Listview shows all 330 townships under each districts where those townships belong and also each states/division each district belongs to respectively.</br>
-The number of townships is only correct as far as 2020. Future increase or decrease in numbers or inclusion of sub-townships/towns may or may not reflect current changes.</br>
+This Listview shows all 330 townships under each districts where those townships belong and also each states/division each district belongs to respectively.\
+The number of townships is only correct as far as 2020. Future increase or decrease in numbers or inclusion of sub-townships/towns may or may not reflect current changes.\
 Selecting a listitem triggers automatic opening of 2 windows:
   - 1 showing a listview of currently selected listitem(s) and 
   - 1 showing a treeview the hierarchical view of currently selected listitem(s).
 
-Both these windows are sticky to the _SRDTTS_ window and will go with it to any location and can switch each other's place between the two.</br>
-The option to turn on/off this auto-opening windows and/or selecting which window to open may be included in the release version.</br>
+Both these windows are sticky to the _SRDTTS_ window and will go with it to any location and can switch each other's place between the two.\
+The option to turn on/off this auto-opening windows and/or selecting which window to open may be included in the release version.\
 
-Once the 2 _Selected Items_ windows are visible, 1 special clickable label will appear between _Opacity_ label and _SR_ label and 2 between _Opacity%_ and _DT_ labels.</br>
-The first one allows transfer of _Opacity_ settings to _Selected Items_ window on the right.</br>
-The middle one allows transfer of _Opacity_ settings to _Selected Items_ window at the bottom.</br>
-The last one will change color to indicate that it is active or not and will transfer _Opacity_ settings to both the other windows at the same time.</br>
+Once the 2 _Selected Items_ windows are visible, 1 special clickable label will appear between _Opacity_ label and _SR_ label and 2 between _Opacity%_ and _DT_ labels.\
+The first one allows transfer of _Opacity_ settings to _Selected Items_ window on the right.\
+The middle one allows transfer of _Opacity_ settings to _Selected Items_ window at the bottom.\
+The last one will change color to indicate that it is active or not and will transfer _Opacity_ settings to both the other windows at the same time.\
 
-![ListView with selecteditem](images/LV_SRDTTS_selectedlistitems_lvandtv.png)
-Information on these windows shall be explained further under their own sections.</br>
+<!-- ![ListView with selecteditem](images/LV_SRDTTS_selectedlistitems_lvandtv.png) -->
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_selectedlistitems_lvandtv.png" width="974" height="910"/>
+Information on these windows shall be explained further under their own sections.\
 ### 1.2.2. ToggleButton - Find
 Find button is meant to be used for finding the name of a township/distrcit/state/region names. But it will also show PCode values if PCode is set to visible and if matched with find keyword.</br>
 Initially and if there is no keyword in the Find textbox and if the AutoSize togglebutton is set to True, the Find window will be smallest.</br>
