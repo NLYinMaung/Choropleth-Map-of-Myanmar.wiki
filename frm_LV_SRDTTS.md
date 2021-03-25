@@ -14,7 +14,7 @@ Main function: is to list all 330 townships under their own respective Districts
 Other functions: will be explained under the explanation for each control.
 <!-- ![SRDTTS](images/SRDTTS.png)</br> -->
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/SRDTTS.png" width="493" height="477"/>
-\
+
 ## 1.2. List of Controls:
 ### 1.2.1. ListView
 <!-- ![ListView](images/LV_SRDTTS.png)\ -->
