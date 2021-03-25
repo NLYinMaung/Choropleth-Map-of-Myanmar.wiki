@@ -17,6 +17,7 @@ With each restarted version, I added more and more functions and understand how 
 which would enhance user experience many folds compared to the very first version of this map project.</br>
 </br>
 ![Choropleth Map of Myanmar](images/themapappforgithub.png)</br>
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/themapappforgithub.png" width="1920" height="1080"/> </br>
 
 ### Choropleth Maps
 Choropleth maps are different from heat (sisarithmic) maps in that the former uses pre-existing geographically defined areas to show data patterns while the latter just uses regions drawn according to the patterns of the variables...</br>
