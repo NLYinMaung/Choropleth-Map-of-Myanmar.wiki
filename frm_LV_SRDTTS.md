@@ -9,7 +9,7 @@ After that, this filled-up table can be imported back from the _Exported Tables_
 Once, _Import_ is successful, the user can see the township shapes corresponding to the township names in the table colored according to the data, he/she entered into the WorkSheet table.
 
 ## 1.1. Basic Information
-Currently, this window can be called up called up using the shortcut key F12.</br>
+Currently, this window can be called up using the shortcut key F12.</br>
 Main function: is to list all 330 townships under their own respective Districts under each State/Division in Myanmar.</br>
 Other functions: will be explained under the explanation for each control.</br>
 <!-- ![SRDTTS](images/SRDTTS.png)</br> -->
