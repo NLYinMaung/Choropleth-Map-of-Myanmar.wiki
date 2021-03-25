@@ -19,7 +19,9 @@ Other functions: will be explained under the explanation for each control.
 ### 1.2.1. ListView
 <!-- ![ListView](images/LV_SRDTTS.png)\ -->
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS.png" width="85%" height="85%"/>
+
 <!-- <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS.png" width="439" height="285"/> -->
+
 This Listview shows all 330 townships under each districts where those townships belong and also each states/division each district belongs to respectively.\
 The number of townships is only correct as far as 2020. Future increase or decrease in numbers or inclusion of sub-townships/towns may or may not reflect current changes.\
 Selecting a listitem triggers automatic opening of 2 windows:
