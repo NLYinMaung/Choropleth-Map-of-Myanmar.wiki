@@ -11,13 +11,13 @@ Once, _Import_ is successful, the user can see the township shapes corresponding
 ## 1.1. Basic Information
 Currently, this window can be called up using the shortcut key F12.\
 Main function: is to list all 330 townships under their own respective Districts under each State/Division in Myanmar.\
-Other functions: will be explained under the explanation for each control.\
+Other functions: will be explained under the explanation for each control.
 <!-- ![SRDTTS](images/SRDTTS.png)</br> -->
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/SRDTTS.png" width="493" height="477"/>\
 ## 1.2. List of Controls:
 ### 1.2.1. ListView
 <!-- ![ListView](images/LV_SRDTTS.png)\ -->
-<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS.png" width="439" height="285"/>
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS.png" width="439" height="285"/>\
 <!-- <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS.png" width="600" height="500"/> -->
 This Listview shows all 330 townships under each districts where those townships belong and also each states/division each district belongs to respectively.\
 The number of townships is only correct as far as 2020. Future increase or decrease in numbers or inclusion of sub-townships/towns may or may not reflect current changes.\
