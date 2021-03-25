@@ -13,4 +13,4 @@ However, this leads to myriads of windows in this project.</br>
 Even though I will only include the bare essentials in the release version, I will try to explain the function of each window for my own clarity and for posterity's sake.</br>
 From here on out, UserForm and Window will be used interchangeably, for my own ease of use.</br>
 
-1. State/Region/District/Township List [LV_SRDTTS](https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/wiki/LV_SRDTTS)
+1. [State/Region/District/Township List](https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/wiki/LV_SRDTTS) - LV_SRDTTS
