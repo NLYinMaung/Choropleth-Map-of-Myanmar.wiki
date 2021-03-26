@@ -136,7 +136,7 @@ Further info on MoveMap window will be available under its own section.
 Only visible after the _Show_ CheckBox under the frame _Map_ was checked.<br>
 Container for the ToggleButtons:
 1. <a href="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/wiki/Townships-List#1213-togglebutton---details" target="_blank" rel="noopener noreferrer">Details</a> 
-2. Identify
+2. <a href="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/wiki/Townships-List#1214-togglebutton---identify" target="_blank" rel="noopener noreferrer">Identify</a> 
 
 ### 1.2.13 ToggleButton - Details
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Shapes_Details.png" width="90%" height="90%"/>
