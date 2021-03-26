@@ -27,6 +27,8 @@ This Listview shows all 330 townships under each districts where those townships
 
 The number of townships is only correct as far as 2020. Future increase or decrease in numbers or inclusion of sub-townships/towns may or may not reflect current changes.
 
+***
+
 Selecting a listitem triggers automatic opening of 2 windows:
   - 1 showing a listview of currently selected listitem(s) and 
   - 1 showing a treeview the hierarchical view of currently selected listitem(s).
