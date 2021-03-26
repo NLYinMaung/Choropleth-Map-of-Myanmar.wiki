@@ -72,17 +72,17 @@ It was a feature meant to help the user easily select townships just by clicking
 The function of this button, is, to turn ON/OFF the ListView's multiselect option and allows using Ctrl+Click or Shift+Click.
 
 ### 1.2.5 ToggleButton - PCode
-[PCodes](http://www.themimu.info/place-codes) are Place Codes, may be intended for indexing places in Myanmar.
+This button is meant for showing or hiding PCodes associated with each State/Region (SR), District (DT) or Township (TS).\
+[PCodes](http://www.themimu.info/place-codes) are Place Codes, may be intended for indexing places in Myanmar.\
+PCodes are place codes maintained and used by Myanmar Information Management Unit (MIMU).\
+I believe that the general/everyday users do not require this field which is the reason I let it be controlled by a toggle button.
 <!--![ListView PCode](images/LV_SRDTTS_PCode_Combined.png)-->
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_PCode_Combined.png" width="90%" height="90%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_PCode_Combined.png" width="1450" height="655"/>-->
 
-This button is meant for showing or hiding PCodes associated with each State/Region (SR), District (DT) or Township (TS).\
-PCodes are place codes maintained and used by Myanmar Information Management Unit (MIMU).\
 When I started coding this project, I thought they are important and necessary as Unique Primary Keys,\
 however, in the ?4th iteration/incarnation of this project, I realized that this is not true.\
 And I will probably stop using them if I ever have to rewrite the code later.\
-The window does not actually increase in height but increased in width only. The image-editor I used just distort photos when 2 photos were merged this way.
 
 ### 1.2.6 CommandButton - Commit
 ![ListView Commit](images/LV_SRDTTS_Commit.png)
