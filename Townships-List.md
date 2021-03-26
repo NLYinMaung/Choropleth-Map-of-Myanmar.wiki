@@ -167,7 +167,7 @@ This is just a label to identify the following label as Opacity Percent.<br>
 Double-clicking on this label resets the _Opacity_ to 100%.
 
 ### 1.2.16 Label - Opacity %
-This label shows the current opacity % of _SRDTTS_ as set by the opacity slider below it.<br>
+This label shows the current opacity % of _Townships List_ as set by the opacity slider below it.<br>
 The _Opacity_ set here can be transferred to the _Selected Items_ listview and treeview.<br>
 Double-clicking on this label resets the _Opacity_ to 100%.
 
@@ -182,20 +182,30 @@ Attached image also shows that the _PCode_ was selected to be shown on the _Sele
 Even though the idea of semi-opaque windows may seem gimmicky to some, it was meant as a feature to help check the data with map shapes to improve user experience if the _Map_ covers it.
 
 ### 1.2.18 Labels - SR/DT/TS and corresponding 3 labels
-These labels show how many townships/districts/state/regions were selected in the listview.</br>
-Unless _MultiSelect_ is turned on, they will show the names but once _MultiSelect_ is ON, they will show only the counts of the selected townships/districts/state/region.</br>
+These labels show how many townships/districts/state/regions were selected in the listview.<br>
+Unless _MultiSelect_ is turned on, they will show the names but once _MultiSelect_ is ON, they will show only the counts of the selected townships/districts/state/region.
+
 ### 1.2.19 Labels - shpName=/shpGRPed and corresponding 2 labels
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_PCode_NoShapesDetails.png" width="70%" height="70%"/>
+<!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_PCode_NoShapesDetails.png" width="854" height="716"/>-->
 <!-- ![ListView Shapes MouseOver NoShapesDetails](images/LV_SRDTTS_MouseOver_PCode_NoShapesDetails.png) -->
-![ListView Shapes MouseOver NoShapesDetails](/images/LV_SRDTTS_MouseOver_PCode_NoShapesDetails.png)
+<!--![ListView Shapes MouseOver NoShapesDetails](/images/LV_SRDTTS_MouseOver_PCode_NoShapesDetails.png)-->
 <!-- <img src="images/LV_SRDTTS_MouseOver_PCode_NoShapesDetails.png" width="600" height="500"/> -->
-_shpName=_ is just a label to identify whether PCodes or PNames (as in Place Names aka township names) are used as shapes' names, at a given time.</br>
-As shown in the photo above, when the mouse cursor is hovered over a shape, it's name=PCode (at that moment, shapenames=PCodes) is shown.</br>
-However, the names of the shapes can be switched to the names of the townships they represent, from the _Shapes Details_ window as shown below, and the shapes' names changed from being PCodes to Township names.</br>
-![ListView Shapes MouseOver PCode](images/LV_SRDTTS_MouseOver_PCode.png)
-This is important if and when shape-mouse-over-name feature is activated.</br>
-In the photo below, the _shapeNames=_ now becomes _PNames to reflect the current state of _shapeNames_ as the corresponding button _shpName=_ button on _Shapes Details_ window.</br>
-![ListView Shapes MouseOver TSName](images/LV_SRDTTS_MouseOver_TSName.png)</br>
-When it comes to this feature, because of the nature of the code behind the default sysmtem mouseover event handler, it uses index of the shape rather than the name of the shape.</br>
-Therefore, if/when the mouse cursor hovers over a grouped shape, all kinds of havoc break lose because the shape index of a member shape inside of a grouped shape now gonna have the same index of a msoFreeform shape and the msoFreeform shape's name will now show up in place of the group member shape.</br>
-That is the reason behind checking the current shapename being PCode/PName(as in place name) and behind the rationale of making sure whether shapes are grouped or not.</br>
-For that reason, _shpGRPed_ is used to identify whether some of the shapes are grouped as msoGroup or all of the shapes are ungrouped msoFreeforms.</br>
+
+_shpName=_ is just a label to identify whether PCodes or PNames (as in Place Names aka township names) are used as shapes' names, at a given time.<br>
+As shown in the photo above, when the mouse cursor is hovered over a shape, it's name=PCode (at that moment, shapenames=PCodes) is shown.<br>
+However, the names of the shapes can be switched to the names of the townships they represent, from the _Shapes Details_ window as shown below, and the shapes' names changed from being PCodes to Township names.
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_PCode.png" width="70%" height="70%"/>
+<!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_PCode.png" width="1554" height="732"/>-->
+<!--![ListView Shapes MouseOver PCode](images/LV_SRDTTS_MouseOver_PCode.png)-->
+
+This is important if and when shape-mouse-over-name feature is activated.<br>
+In the photo below, the _shapeNames=_ now becomes _PNames to reflect the current state of _shapeNames_ as the corresponding button _shpName=_ button on _Shapes Details_ window.<br>
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_TSName.png" width="70%" height="70%"/>
+<!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_TSName.png" width="1536" height="732"/>-->
+<!--![ListView Shapes MouseOver TSName](images/LV_SRDTTS_MouseOver_TSName.png)<br>-->
+
+When it comes to this feature, because of the nature of the code behind the default sysmtem mouseover event handler, it uses index of the shape rather than the name of the shape.<br>
+Therefore, if/when the mouse cursor hovers over a grouped shape, all kinds of havoc break lose because the shape index of a member shape inside of a grouped shape now gonna have the same index of a msoFreeform shape and the msoFreeform shape's name will now show up in place of the group member shape.<br>
+That is the reason behind checking the current shapename being PCode/PName(as in place name) and behind the rationale of making sure whether shapes are grouped or not.<br>
+For that reason, _shpGRPed_ is used to identify whether some of the shapes are grouped as msoGroup or all of the shapes are ungrouped msoFreeforms.
