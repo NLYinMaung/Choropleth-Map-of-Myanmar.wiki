@@ -91,19 +91,25 @@ And I will probably stop using them if I ever have to rewrite the code later.
 
 In the photo, there are 5 listitems selected but in the Committed Selections window, there are 6 listitems because the first item was already committed before selecting 5 listitems.\
 The Commit button was so named, like I said before, for the lack of a better name, at the time of coding.\
-In a sense, it commits what's selected in the listview to a new collection (not VBA collection).\
-It opens a new window showing committed selections which shows all selected items from the listview, which can be further processed as desired.\
+In a sense, it commits what's selected in the township list to a new collection (not a VBA collection type).\
+It opens a new window showing committed selections which shows all selected items from the listview, which can be further processed as per user desire.\
 Further info on Committed Selections window shall be discussed in their own section.
 
 ### 1.2.7 CommandButton - CommitAll
-This button simply commit all 330 townships (in other words, the whole country) into Committed Selection Window for further processing.</br>
+This button simply commit all 330 townships (in other words, the whole country) into Committed Selection Window for further processing.
+
 ### 1.2.8 CommandButton - Select from Range
-This button was meant to allow selection of listitems in the listview based on a selection made on a worksheet range.</br>
-It is similar to _Load fr Range_ button on Exported Selections window but only for selection purposes without actually loading the WorkSheet range data into the Committed Selections window. At the time of writing this README.md, itt is not yet implemented.</br>
+This button was meant to allow selection of listitems in the listview based on a selection made on a worksheet range.\
+It is similar to _Load fr Range_ button on Exported Selections window but only for selection purposes without actually loading the WorkSheet range data into the Committed Selections window. At the time of writing this README.md, itt is not yet implemented.\
+
 ### 1.2.9 ToggleButton - Tables
-![ListView Exported Selections](images/LV_SRDTTS_Exported_Selections.png)
-This buttons was named as Tables because it shows the list of the Tables in the WorkSheet Ranges that were exported from the EXPORT button under the frame _toSheet_ on _[Committed Selections](https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar#126-commandbutton---commit)_ window.</br>
-Further info on the Exported Selections window shall be presented in its own section.</br>
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Exported_Selections.png" width="90%" height="90%"/>
+<!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Exported_Selections.png" width="877" height="474"/>-->
+<!--![ListView Exported Selections](images/LV_SRDTTS_Exported_Selections.png)-->
+
+This buttons was named as Tables because it shows the list of the Tables in the WorkSheet Ranges that were exported from the EXPORT button under the frame _toSheet_ on _[Committed Selections](https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar#126-commandbutton---commit)_ window.\
+Further info on the Exported Selections window shall be presented in its own section.
+
 ### 1.2.10 Frame - Map
 This frame was there for a place holder for the 3 CheckBoxes.<br>
 1. Show
