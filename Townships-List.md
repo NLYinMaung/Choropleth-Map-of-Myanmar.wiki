@@ -114,8 +114,8 @@ Further info on the _Exported Selections_ window shall be presented in its own s
 ### 1.2.10 Frame - Map
 This frame was there for a place holder for the 3 CheckBoxes.<br>
 1. <b>Show</b><br>
-  -Changes the visibility of the map. Also enables/disables the remaining 2 CheckBoxes.<br>
-  -Also changes the visibility of _MoveMap_ button and the frame _Shape_ containing _Details_ and _Identify_ buttons with the latter still disabled until the _Select_ CheckBox was checked.<br>
+  -Changes the visibility of the map and enables/disables the remaining 2 CheckBoxes.<br>
+  -Also changes the visibility of _MoveMap_ button and the frame _Shape_ - containing _Details_ and _Identify_ buttons with the latter still disabled until the _Select_ CheckBox was checked.<br>
 2. <b>Identify</b><br>
   -Allows visual identification, of the clicked listitem in the listview, as represented by a green shape in the map.<br>
   -It still does not allow direct selection of a shape using the mouse.<br>
@@ -133,16 +133,24 @@ Shows the MoveMap window which can be used to move the Map window around the scr
 Further info on MoveMap window will be available under its own section.
 
 ### 1.2.12 Frame - Shape
-Only visible after the _Show_ CheckBox under the frame _Map_ was checked.</br>
-Container for the ToggleButtons:</br>
+Only visible after the _Show_ CheckBox under the frame _Map_ was checked.<br>
+Container for the ToggleButtons:
 1. Details
 2. Identify
+
 ### 1.2.13 ToggleButton - Details
-![ListView Shapes Details](images/LV_SRDTTS_Shapes_Details.png)
-Opens the Shapes Details window which contains detailed information about the msoFreeform/msoGroup shapes representing different townships.</br>
-If and when _Details_ button is turned to ON state, detailed information of the shape corresponding to the selected listitem in the listview will get selected in Shapes Details window.</br>
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Shapes_Details.png" width="60%" height="60%"/>
+<!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Shapes_Details.png" width="1165" height="481"/>-->
+<!--![ListView Shapes Details](images/LV_SRDTTS_Shapes_Details.png)-->
+
+Opens the Shapes Details window which contains detailed information about the msoFreeform/msoGroup shapes representing different townships.<br>
+If and when _Details_ button is turned to ON state, detailed information of the shape corresponding to the selected listitem in the listview will get selected in Shapes Details window.<br>
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Identify_Details.png" width="60%" height="60%"/>
+<!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Identify_Details.png" width="1492" height="697"/>-->
 ![ListView Shapes Identify Details](images/LV_SRDTTS_Identify_Details.png)
-If _Identify_ button is also turned ON when _Details_ was ON, the shape corresponding to the selected item in listview will be colored green and Shapes Details window will also show that shape's detailed information.</br>
+
+If _Identify_ button is also turned ON when _Details_ was ON, the shape corresponding to the selected item in listview will be colored green and Shapes Details window will also show that shape's detailed information.
+
 ### 1.2.14 ToggleButton - Identify
 ![ListView Shapes Select Identify](images/LV_SRDTTS_Select_Identify.png)
 Opens the Shapes Details window if not opened yet if and when a shape was selected on the map using mouse.</br>
