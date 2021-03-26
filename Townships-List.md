@@ -139,13 +139,13 @@ Container for the ToggleButtons:
 2. Identify
 
 ### 1.2.13 ToggleButton - Details
-<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Shapes_Details.png" width="80%" height="80%"/>
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Shapes_Details.png" width="90%" height="90%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Shapes_Details.png" width="1165" height="481"/>-->
 <!--![ListView Shapes Details](images/LV_SRDTTS_Shapes_Details.png)-->
 
 Opens the Shapes Details window which contains detailed information about the msoFreeform/msoGroup shapes representing different townships.<br>
 If and when _Details_ button is turned to ON state, detailed information of the shape corresponding to the selected listitem in the listview will get selected in Shapes Details window.<br>
-<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Identify_Details.png" width="90%" height="90%"/>
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Identify_Details.png" width="100%" height="100%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Identify_Details.png" width="1492" height="697"/>-->
 ![ListView Shapes Identify Details](images/LV_SRDTTS_Identify_Details.png)
 
