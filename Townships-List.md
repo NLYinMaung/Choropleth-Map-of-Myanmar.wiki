@@ -73,8 +73,9 @@ The function of this button, is, to turn ON/OFF the ListView's multiselect optio
 
 ### 1.2.5 ToggleButton - PCode
 This button is meant for showing or hiding PCodes associated with each State/Region (SR), District (DT) or Township (TS).\
-[PCodes](http://www.themimu.info/place-codes) are Place Codes, may be intended for indexing places in Myanmar and maintained and used primarily by <!--Myanmar Information Management Unit ([MIMU](http://themimu.info/ target="_blank" rel="noopener noreferrer")).\-->
+[PCodes](http://www.themimu.info/place-codes) are Place Codes, intended for indexing places in Myanmar and maintained and used primarily by 
 <p>Myanmar Information Management Unit <a href="http://themimu.info/" target="_blank" rel="noopener noreferrer"></a>.</p>
+<!--Myanmar Information Management Unit ([MIMU](http://themimu.info/ target="_blank" rel="noopener noreferrer")).\-->
 I believe that the general/everyday users do not require this field which is the reason I let it be controlled by a toggle button.
 <!--![ListView PCode](images/LV_SRDTTS_PCode_Combined.png)-->
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_PCode_Combined.png" width="90%" height="90%"/>
