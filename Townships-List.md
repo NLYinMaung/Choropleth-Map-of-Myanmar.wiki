@@ -114,19 +114,24 @@ Further info on the _Exported Selections_ window shall be presented in its own s
 ### 1.2.10 Frame - Map
 This frame was there for a place holder for the 3 CheckBoxes.<br>
 1. Show
-      Changes the visibility of the map. Also enables/disables the remaining 2 CheckBoxes.</br>
-      Also changes the visibility of _MoveMap_ button and the frame _Shape_ containing _Details_ and _Identify_ buttons with the latter still disabled until the _Select_ CheckBox was checked.</br>
+      Changes the visibility of the map. Also enables/disables the remaining 2 CheckBoxes.<br>
+      Also changes the visibility of _MoveMap_ button and the frame _Shape_ containing _Details_ and _Identify_ buttons with the latter still disabled until the _Select_ CheckBox was checked.<br>
 2. Identify
-      Allows visual identification, of the clicked listitem in the listview, as represented by a green shape in the map.</br>
-      It still does not allow direct selection of a shape using the mouse.</br>
+      Allows visual identification, of the clicked listitem in the listview, as represented by a green shape in the map.<br>
+      It still does not allow direct selection of a shape using the mouse.<br>
 3. Select
-      Allows a single mapshape to be selected.</br>
-      Also enables the _Identify_ Toggle Button.</br>
+      Allows a single mapshape to be selected.<br>
+      Also enables the _Identify_ Toggle Button.
+
 ### 1.2.11 ToggleButton - MoveMap
-![ListView Shapes Details](images/LV_SRDTTS_MoveMap.png)
-Not visible unless the _Show_ CheckBox under the frame _Map_ was checked.</br>
-Shows the MoveMap window which can be used to move the Map window around the screen as the Map was locked down under normal user conditions to prevent accidental changes.</br>
-Further info on MoveMap window will be available under its own section.</br>
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MoveMap.png" width="90%" height="90%"/>
+<!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MoveMap.png" width="808" height="715"/>-->
+<!--![ListView Shapes Details](images/LV_SRDTTS_MoveMap.png)-->
+
+Not visible unless the _Show_ CheckBox under the frame _Map_ was checked.<br>
+Shows the MoveMap window which can be used to move the Map window around the screen as the Map was locked down under normal user conditions to prevent accidental changes.<br>
+Further info on MoveMap window will be available under its own section.
+
 ### 1.2.12 Frame - Shape
 Only visible after the _Show_ CheckBox under the frame _Map_ was checked.</br>
 Container for the ToggleButtons:</br>
