@@ -195,13 +195,13 @@ Unless _MultiSelect_ is turned on, they will show the names but once _MultiSelec
 _shpName=_ is just a label to identify whether PCodes or PNames (as in Place Names aka township names) are used as shapes' names, at a given time.<br>
 As shown in the photo above, when the mouse cursor is hovered over a shape, it's name=PCode (at that moment, shapenames=PCodes) is shown.<br>
 However, the names of the shapes can be switched to the names of the townships they represent, from the _Shapes Details_ window as shown below, and the shapes' names changed from being PCodes to Township names.
-<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_PCode.png" width="70%" height="70%"/>
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_PCode.png" width="100%" height="100%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_PCode.png" width="1554" height="732"/>-->
 <!--![ListView Shapes MouseOver PCode](images/LV_SRDTTS_MouseOver_PCode.png)-->
 
 This is important if and when shape-mouse-over-name feature is activated.<br>
 In the photo below, the _shapeNames=_ now becomes _PNames to reflect the current state of _shapeNames_ as the corresponding button _shpName=_ button on _Shapes Details_ window.<br>
-<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_TSName.png" width="70%" height="70%"/>
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_TSName.png" width="100%" height="100%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_TSName.png" width="1536" height="732"/>-->
 <!--![ListView Shapes MouseOver TSName](images/LV_SRDTTS_MouseOver_TSName.png)<br>-->
 
