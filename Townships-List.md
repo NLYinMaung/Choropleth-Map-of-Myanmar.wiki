@@ -200,13 +200,19 @@ However, the names of the shapes can be switched to the names of the townships t
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_PCode.png" width="1554" height="732"/>-->
 <!--![ListView Shapes MouseOver PCode](images/LV_SRDTTS_MouseOver_PCode.png)-->
 
-This is important if and when shape-mouse-over-name feature is activated.<br>
-In the photo below, the _shapeNames=_ now becomes _PName_ to reflect the current state of _shapeNames_ as the corresponding button _shpName=_ button on _Shapes Details_ window.<br>
+This is important if and when shape-mouse-over-name feature is activated by toggling the _MouseOver_ button.<br>
+In the photo below, the _shapeNames=_ now becomes _PName_ to reflect the current state of _shapeNames_ as the corresponding button _shpName=_ button on _Shapes Details_ window got toggled to _ON_.<br>
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_TSName.png" width="100%" height="100%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_TSName.png" width="1536" height="732"/>-->
 <!--![ListView Shapes MouseOver TSName](images/LV_SRDTTS_MouseOver_TSName.png)<br>-->
 
-When it comes to this feature, because of the nature of the code behind the default sysmtem mouseover event handler, it uses index of the shape rather than the name of the shape.<br>
-Therefore, if/when the mouse cursor hovers over a grouped shape, all kinds of havoc break lose because the shape index of a member shape inside of a grouped shape now gonna have the same index of a msoFreeform shape and the msoFreeform shape's name will now show up in place of the group member shape.<br>
+The default system behaviour if/when mouse cursor is hovering over a shape, it's name will be shown in a toast-style small dialog window.<br>
+As of now and as far as I know, this mouse-over-shape-show-shape-name event cannot be disabled nor handled by us mortals.<br>
+But, I also know that there is no guarantee that this is going to be the case forever.<br>
+
+In the _Shapes Details_ window, there is a button named _MouseOver_ which is actually an attempt to mimic the system feature stated above to try to identify the shape under mouse cursor.<br>
+When it comes to this feature, because of the nature of the code behind the default system mouse-over-shape-show-shape-name event-handler, I have to employ an event class which uses _<b>index</b>_ of the shape rather than the name of the shape, because it's the only information exposed in that event.<br>
+
+If/When the mouse cursor hovers over a grouped shape, all kinds of havoc break lose because the shape index of a member shape inside of a grouped shape now gonna have the same index of a msoFreeform shape and the msoFreeform shape's index will now show up in place of the group member shape's.<br>
 That is the reason behind checking the current shapename being PCode/PName(as in place name) and behind the rationale of making sure whether shapes are grouped or not.<br>
-For that reason, _shpGRPed_ is used to identify whether some of the shapes are grouped as msoGroup or all of the shapes are ungrouped msoFreeforms.
+For that reason, _shpGRPed_ is used to identify whether some of the shapes are grouped as msoGroup or all of the shapes are ungrouped msoFreeforms.<br>
