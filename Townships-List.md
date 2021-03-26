@@ -39,9 +39,9 @@ The option to turn on/off this auto-opening windows and/or selecting which windo
 
 Once the 2 _Selected Items_ windows are visible, _*a*_ special clickable label will appear between _Opacity_ label and _SR_ label and _*another 2*_ between _Opacity%_ and _DT_ labels.\
 Counting from top, 
--the first one allows transfer of _Opacity_ settings to _Selected Items_ window on the right.&nbsp
--the middle one allows transfer of _Opacity_ settings to _Selected Items_ window at the bottom.\
--the last one will change color to indicate that it is active or not and will transfer _Opacity_ settings to both the other windows at the same time.
+*the first one allows transfer of _Opacity_ settings to _Selected Items_ window on the right.\
+*the middle one allows transfer of _Opacity_ settings to _Selected Items_ window at the bottom.\
+*the last one will change color to indicate that it is active or not and will transfer _Opacity_ settings to both the other windows at the same time.
 
 <!-- ![ListView with selecteditem](images/LV_SRDTTS_selectedlistitems_lvandtv.png) -->
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_selectedlistitems_lvandtv.png" width="974" height="910"/>-->
