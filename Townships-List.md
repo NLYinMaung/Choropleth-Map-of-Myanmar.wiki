@@ -73,16 +73,16 @@ The function of this button, is, to turn ON/OFF the ListView's multiselect optio
 
 ### 1.2.5 ToggleButton - PCode
 This button is meant for showing or hiding PCodes associated with each State/Region (SR), District (DT) or Township (TS).\
-[PCodes](http://www.themimu.info/place-codes) are Place Codes, intended for indexing places in Myanmar and maintained and used primarily by Myanmar Information Management Unit <a href="http://themimu.info/" target="_blank" rel="noopener noreferrer">MIMU</a>.
-<!--Myanmar Information Management Unit ([MIMU](http://themimu.info/ target="_blank" rel="noopener noreferrer")).\-->
+[PCodes](http://www.themimu.info/place-codes) are Place Codes, intended for indexing places in Myanmar and maintained and used primarily by Myanmar Information Management Unit <a href="http://themimu.info/" target="_blank" rel="noopener noreferrer">(MIMU)</a>.
 I believe that the general/everyday users do not require this field which is the reason I let it be controlled by a toggle button.
-<!--![ListView PCode](images/LV_SRDTTS_PCode_Combined.png)-->
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_PCode_Combined.png" width="90%" height="90%"/>
+<!--Myanmar Information Management Unit ([MIMU](http://themimu.info/ target="_blank" rel="noopener noreferrer")).\-->
+<!--![ListView PCode](images/LV_SRDTTS_PCode_Combined.png)-->
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_PCode_Combined.png" width="1450" height="655"/>-->
 
 When I started coding this project, I thought they are important and necessary as Unique Primary Keys,\
 however, in the ?4th iteration/incarnation of this project, I realized that this is not true.\
-And I will probably stop using them if I ever have to rewrite the code later.\
+And I will probably stop using them if I ever have to rewrite the code later.
 
 ### 1.2.6 CommandButton - Commit
 ![ListView Commit](images/LV_SRDTTS_Commit.png)
