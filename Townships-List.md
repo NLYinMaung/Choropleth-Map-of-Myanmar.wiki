@@ -13,7 +13,7 @@ In the relase version, the user might be allowed to change the assigned colors t
 ## 1.1. Basic Information
 Currently, this window can be called up using the shortcut key _<b>F12</b>_.\
 Main function: is to list all 330 townships under their own respective Districts under each corresponding State/Division in Myanmar.\
-Other functions: will be explained under the explanation for each control.
+The function of each control on this window will be explained under the explanation for each one.
 <!-- ![SRDTTS](images/SRDTTS.png)</br> -->
 <!-- <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/SRDTTS.png" width="493" height="477"/> -->
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/SRDTTS.png" width="40%" height="40%"/>
