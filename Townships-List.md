@@ -201,7 +201,7 @@ However, the names of the shapes can be switched to the names of the townships t
 <!--![ListView Shapes MouseOver PCode](images/LV_SRDTTS_MouseOver_PCode.png)-->
 
 This is important if and when shape-mouse-over-name feature is activated.<br>
-In the photo below, the _shapeNames=_ now becomes _PNames to reflect the current state of _shapeNames_ as the corresponding button _shpName=_ button on _Shapes Details_ window.<br>
+In the photo below, the _shapeNames=_ now becomes _PName_ to reflect the current state of _shapeNames_ as the corresponding button _shpName=_ button on _Shapes Details_ window.<br>
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_TSName.png" width="100%" height="100%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_TSName.png" width="1536" height="732"/>-->
 <!--![ListView Shapes MouseOver TSName](images/LV_SRDTTS_MouseOver_TSName.png)<br>-->
