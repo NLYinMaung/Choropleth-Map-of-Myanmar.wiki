@@ -6,7 +6,7 @@ Then they commit these selected townships into _Committed Selections_ window.\
 After these selected townships were committed to a list, they can be exported onto the WorkSheet as a table.\
 Then the user can fill up each township's data beside a corresponding township.\
 After that, this filled-up table can be imported back from the _Exported Tables_ window's _Import_ button.\
-Once, _Import_ is successful, the user can see the township shapes corresponding to the township names in the table colored according to the data, he/she entered into the WorkSheet table.
+Once, _Import_ is successful, the user can now see the township shapes colored according to the data entered into the WorkSheet table.
 
 ## 1.1. Basic Information
 Currently, this window can be called up using the shortcut key F12.\
@@ -23,8 +23,8 @@ Other functions: will be explained under the explanation for each control.
 
 <!-- <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS.png" width="439" height="285"/> -->
 
-This Listview shows all 330 townships under each districts where those townships belong and also each states/division each district belongs to respectively.\
-The number of townships is only correct as far as 2020. Future increase or decrease in numbers or inclusion of sub-townships/towns may or may not reflect current changes.\
+This Listview shows all 330 townships under each districts where those townships belong and also each states/division each district belongs to respectively.\\
+The number of townships is only correct as far as 2020. Future increase or decrease in numbers or inclusion of sub-townships/towns may or may not reflect current changes.\\
 Selecting a listitem triggers automatic opening of 2 windows:
   - 1 showing a listview of currently selected listitem(s) and 
   - 1 showing a treeview the hierarchical view of currently selected listitem(s).
