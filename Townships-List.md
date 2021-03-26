@@ -114,14 +114,14 @@ Further info on the _Exported Selections_ window shall be presented in its own s
 ### 1.2.10 Frame - Map
 This frame was there for a place holder for the 3 CheckBoxes.<br>
 1. <b>Show</b>
-      Changes the visibility of the map. Also enables/disables the remaining 2 CheckBoxes.<br>
-      Also changes the visibility of _MoveMap_ button and the frame _Shape_ containing _Details_ and _Identify_ buttons with the latter still disabled until the _Select_ CheckBox was checked.<br>
+  -Changes the visibility of the map. Also enables/disables the remaining 2 CheckBoxes.<br>
+  -Also changes the visibility of _MoveMap_ button and the frame _Shape_ containing _Details_ and _Identify_ buttons with the latter still disabled until the _Select_ CheckBox was checked.<br>
 2. <b>Identify</b>
-      Allows visual identification, of the clicked listitem in the listview, as represented by a green shape in the map.<br>
-      It still does not allow direct selection of a shape using the mouse.<br>
+  -Allows visual identification, of the clicked listitem in the listview, as represented by a green shape in the map.<br>
+  -It still does not allow direct selection of a shape using the mouse.<br>
 3. <b>Select</b>
-      Allows a single mapshape to be selected.<br>
-      Also enables the _Identify_ Toggle Button.
+  -Allows a single mapshape to be selected.<br>
+  -Also enables the _Identify_ Toggle Button.
 
 ### 1.2.11 ToggleButton - MoveMap
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MoveMap.png" width="80%" height="80%"/>
