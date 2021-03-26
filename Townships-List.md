@@ -153,7 +153,7 @@ If and when _Details_ button is turned to ON state, detailed information of the 
 If <a href="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/wiki/Townships-List#1214-togglebutton---identify">_Identify_</a> button is also turned ON when _Details_ was ON, the shape corresponding to the selected item:Township in _Townships List_ will be colored green and the _Shapes Details_ window will also show that shape's detailed information.
 
 ### 1.2.14 ToggleButton - Identify
-<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Select_Identify.png" width="70%" height="70%"/>
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Select_Identify.png" width="100%" height="100%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Select_Identify.png" width="1489" height="731"/>-->
 <!--![ListView Shapes Select Identify](images/LV_SRDTTS_Select_Identify.png)-->
 
