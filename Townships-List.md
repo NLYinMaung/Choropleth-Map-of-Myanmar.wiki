@@ -1,8 +1,7 @@
 # 1. Townships List
 This window is designated to be the Main window in using this map tool.\
 The sequence of user actions is imagined to follow each window which can be opened from this window.\
-<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/action_flow.png" width="80%" height="80%"/>
-
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/action_flow.png" width="80%" height="80%"/><br>
 First, the user opens this window. Then select the townships that they want to work with.\
 Then they commit these selected townships into _Committed Selections_ window.\
 After these selected townships were committed to a list, they can be exported onto the WorkSheet as a table, with or without saving to a list under a user-defined name. This _Save_ selection as a list may be implemented in the release version.\
