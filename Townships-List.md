@@ -27,7 +27,7 @@ The function of each control on this window will be explained under the explanat
 
 This Listview shows all 330 townships under each district to which those townships belong and also to each state/division to which each district in turn belongs, respectively.
 
-The number of townships is only correct as far as 2020.\
+The number of townships is only correct as far as available on themimu.info as of 2020.\
 Future increase or decrease in numbers or inclusion of sub-townships/towns may or may not reflect current changes.
 
 ***
