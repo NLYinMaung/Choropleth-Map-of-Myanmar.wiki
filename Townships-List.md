@@ -124,7 +124,7 @@ This frame was there for a place holder for the 3 CheckBoxes.<br>
   -Also enables the _Identify_ Toggle Button.
 
 ### 1.2.11 ToggleButton - MoveMap
-<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MoveMap.png" width="80%" height="80%"/>
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MoveMap.png" width="70%" height="70%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MoveMap.png" width="808" height="715"/>-->
 <!--![ListView Shapes Details](images/LV_SRDTTS_MoveMap.png)-->
 
