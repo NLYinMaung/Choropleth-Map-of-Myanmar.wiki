@@ -11,7 +11,7 @@ Once, _Import_ is successful, the selected township shapes will be colored based
 In the relase version, the user might be allowed to change the assigned colors though it is not guaranteed.
 
 ## 1.1. Basic Information
-Currently, this window can be called up using the shortcut key F12.\
+Currently, this window can be called up using the shortcut key _<b>F12</b>_.\
 Main function: is to list all 330 townships under their own respective Districts under each State/Division in Myanmar.\
 Other functions: will be explained under the explanation for each control.
 <!-- ![SRDTTS](images/SRDTTS.png)</br> -->
