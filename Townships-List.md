@@ -186,16 +186,16 @@ These labels show how many townships/districts/state/regions were selected in th
 Unless _MultiSelect_ is turned on, they will show the names but once _MultiSelect_ is ON, they will show only the counts of the selected townships/districts/state/region.
 
 ### 1.2.19 Labels - shpName=/shpGRPed and corresponding 2 labels
-<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_PCode_NoShapesDetails.png" width="70%" height="70%"/>
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_PCode_NoShapesDetails.png" width="60%" height="60%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_PCode_NoShapesDetails.png" width="854" height="716"/>-->
 <!-- ![ListView Shapes MouseOver NoShapesDetails](images/LV_SRDTTS_MouseOver_PCode_NoShapesDetails.png) -->
 <!--![ListView Shapes MouseOver NoShapesDetails](/images/LV_SRDTTS_MouseOver_PCode_NoShapesDetails.png)-->
 <!-- <img src="images/LV_SRDTTS_MouseOver_PCode_NoShapesDetails.png" width="600" height="500"/> -->
 
 The label _shpName=_ is there to identify whether PCodes or PNames (as in Place Names aka township names) are used as shapes' names, at any given time.<br>
-As shown in the photo above, when the mouse cursor is hovered over a shape, the PCode that is set as it's name (at that moment, _shapeNames=PCode_) is shown in a toast-like-small-window as <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_PCode_Cropped.png" width="7%" height="7%"/>.<br>
+As shown in the photo above, when the mouse cursor is hovered over a shape, the PCode that is set as it's name (at that moment, _shapeNames=PCode_) is shown in a toast-like-small-window as <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_PCode_Cropped.png" width="8%" height="8%"/>.<br>
 ***
-However, the names of the shapes can be switched to the names of the townships they represent, from the _Shapes Details_ window as shown below, and the shapes' names got changed from being PCodes to PNames (township names) as <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_TSName_Cropped.png" width="7%" height="7%"/>.<br>
+However, the names of the shapes can be switched to the names of the townships they represent, from the _Shapes Details_ window as shown below, and the shapes' names got changed from being PCodes to PNames (township names) as <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_TSName_Cropped.png" width="8%" height="8%"/>.<br>
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_PCode.png" width="100%" height="100%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_PCode.png" width="1554" height="732"/>-->
 <!--![ListView Shapes MouseOver PCode](images/LV_SRDTTS_MouseOver_PCode.png)-->
