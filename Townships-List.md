@@ -3,10 +3,11 @@ This window is designated to be the Main window in using this map tool.\
 The sequence of user actions is imagined to follow each window which can be opened from this window.\
 First, the user opens this window. Then select the townships that they want to work with.\
 Then they commit these selected townships into _Committed Selections_ window.\
-After these selected townships were committed to a list, they can be exported onto the WorkSheet as a table.\
-Then the user can fill up each township's data beside a corresponding township.\
-After that, this filled-up table can be imported back from the _Exported Tables_ window's _Import_ button.\
-Once, _Import_ is successful, the user can now see the township shapes colored according to the data entered into the WorkSheet table.
+After these selected townships were committed to a list, they can be exported onto the WorkSheet as a table, with or without saving to a list under a user-defined name. This _Save_ selection as a list may be implemented in the release version.\
+Then the user can fill up each township's data beside a corresponding township cell/range in the table on the WorkSheet.\
+After that, this filled-up table can be imported back using the _Import_ button on _Exported Tables_ window.\
+Once, _Import_ is successful, the selected township shapes will be colored based on the data entered into WorkSheet table.\
+In the relase version, the user might be allowed to change the assigned colors though it is not guaranteed.
 
 ## 1.1. Basic Information
 Currently, this window can be called up using the shortcut key F12.\
