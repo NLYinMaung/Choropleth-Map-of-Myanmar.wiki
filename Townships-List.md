@@ -51,7 +51,7 @@ Counting from top,
 Information on these windows shall be explained further under their own sections.
 
 ### 1.2.2. ToggleButton - Find
-<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_tglbtn_find.png" width="90%" height="90%"/>
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_tglbtn_find.png" width="80%" height="80%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_tglbtn_find.png" width="1024" height="468"/>-->
 <!--![ListView Find button](images/LV_SRDTTS_tglbtn_find.png)-->
 
