@@ -27,7 +27,7 @@ The function of each control on this window will be explained under the explanat
 
 This Listview shows all 330 townships under each district to which those townships belong and also to each state/division to which each district in turn belongs, respectively.
 
-The number of townships is only correct as far as available on themimu.info as of 2020.\
+The number of townships is only correct as far as available on <a href="http://themimu.info/" target="_blank" rel="noopener noreferrer">(MIMU)</a> as of 2020.\
 Future increase or decrease in numbers or inclusion of sub-townships/towns may or may not reflect current changes.
 
 ***
@@ -75,7 +75,8 @@ The function of this button, is, to turn ON/OFF the ListView's multiselect optio
 
 ### 1.2.5 ToggleButton - PCode
 This button is meant for showing or hiding PCodes associated with each State/Region (SR), District (DT) or Township (TS).\
-[PCodes](http://www.themimu.info/place-codes) are Place Codes, intended for indexing places in Myanmar and maintained and used primarily by Myanmar Information Management Unit <a href="http://themimu.info/" target="_blank" rel="noopener noreferrer">(MIMU)</a>.\
+<!--[PCodes](http://www.themimu.info/place-codes)-->
+<a href="http://www.themimu.info/place-codes" target="_blank" rel="noopener noreferrer">PCodes</a> are Place Codes, intended for indexing places in Myanmar and maintained and used primarily by Myanmar Information Management Unit <a href="http://themimu.info/" target="_blank" rel="noopener noreferrer">(MIMU)</a>.\
 I believe that the general/everyday users do not require this field which is the reason I let it be controlled by a toggle button.
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_PCode_Combined.png" width="90%" height="90%"/>
 <!--Myanmar Information Management Unit ([MIMU](http://themimu.info/ target="_blank" rel="noopener noreferrer")).\-->
