@@ -38,14 +38,15 @@ Both these windows are sticky to the _Townships List_ window and will go with it
 The option to turn on/off this auto-opening windows and/or selecting which window to open may be included in the release version.
 
 Once the 2 _Selected Items_ windows are visible, _*a*_ special clickable label will appear between _Opacity_ label and _SR_ label and _*another 2*_ between _Opacity%_ and _DT_ labels.\
-Counting from top,<ul>
-<li>the first one allows transfer of _Opacity_ settings to _Selected Items_ window on the right.</li>
-<li>the middle one allows transfer of _Opacity_ settings to _Selected Items_ window at the bottom.</li>
-<li>the last one will change color to indicate that it is active or not and will transfer _Opacity_ settings to both the other windows at the same time.</li>
+Counting from top,
+<ul>
+  <li>the first one allows transfer of _Opacity_ settings to _Selected Items_ window on the right.</li>
+  <li>the middle one allows transfer of _Opacity_ settings to _Selected Items_ window at the bottom.</li>
+  <li>the last one will change color to indicate that it is active or not and will transfer _Opacity_ settings to both the other windows at the same time.</li>
 </ul>
 <!-- ![ListView with selecteditem](images/LV_SRDTTS_selectedlistitems_lvandtv.png) -->
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_selectedlistitems_lvandtv.png" width="974" height="910"/>-->
-<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_selectedlistitems_lvandtv.png" width="80%" height="80%"/>
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_selectedlistitems_lvandtv.png" width="90%" height="90%"/>
 
 Information on these windows shall be explained further under their own sections.
 
