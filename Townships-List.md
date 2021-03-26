@@ -23,9 +23,10 @@ Other functions: will be explained under the explanation for each control.
 
 <!-- <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS.png" width="439" height="285"/> -->
 
-This Listview shows all 330 townships under each districts where those townships belong and also each states/division each district belongs to respectively.
+This Listview shows all 330 townships under each district to which those townships belong and also to each state/division to which each district in turn belongs, respectively.
 
-The number of townships is only correct as far as 2020. Future increase or decrease in numbers or inclusion of sub-townships/towns may or may not reflect current changes.
+The number of townships is only correct as far as 2020.\
+Future increase or decrease in numbers or inclusion of sub-townships/towns may or may not reflect current changes.
 
 ***
 
@@ -33,10 +34,10 @@ Selecting a listitem triggers automatic opening of 2 windows:
   - 1 showing a listview of currently selected listitem(s) and 
   - 1 showing a treeview the hierarchical view of currently selected listitem(s).
 
-Both these windows are sticky to the _SRDTTS_ window and will go with it to any location and can switch each other's place between the two.\
+Both these windows are sticky to the _Townships List_ window and will go with it to any location and can switch each other's place at the right or at the bottom of the Main window.\
 The option to turn on/off this auto-opening windows and/or selecting which window to open may be included in the release version.
 
-Once the 2 _Selected Items_ windows are visible, 1 special clickable label will appear between _Opacity_ label and _SR_ label and 2 between _Opacity%_ and _DT_ labels.\
+Once the 2 _Selected Items_ windows are visible, _a_ special clickable label will appear between _Opacity_ label and _SR_ label and 2 between _Opacity%_ and _DT_ labels.\
 The first one allows transfer of _Opacity_ settings to _Selected Items_ window on the right.\
 The middle one allows transfer of _Opacity_ settings to _Selected Items_ window at the bottom.\
 The last one will change color to indicate that it is active or not and will transfer _Opacity_ settings to both the other windows at the same time.\
