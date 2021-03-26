@@ -172,7 +172,7 @@ The _Opacity_ set here can be transferred to the _Selected Items_ listview and t
 Double-clicking on this label resets the _Opacity_ to 100%.
 
 ### 1.2.17 Slider - Opacity
-<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Opacity_Sample.png" width="70%" height="70%"/>
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Opacity_Sample.png" width="60%" height="60%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Opacity_Sample.png" width="946" height="923"/>-->
 <!--![ListView Shapes Select Identify](images/LV_SRDTTS_Opacity_Sample.png)-->
 
