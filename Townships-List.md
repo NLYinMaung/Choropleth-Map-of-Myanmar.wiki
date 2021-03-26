@@ -85,7 +85,7 @@ however, in the ?4th iteration/incarnation of this project, I realized that this
 And I will probably stop using them if I ever have to rewrite the code later.
 
 ### 1.2.6 CommandButton - Commit
-<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Commit.png" width="90%" height="90%"/>
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Commit.png" width="80%" height="80%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Commit.png" width="1040" height="492"/>-->
 <!--![ListView Commit](images/LV_SRDTTS_Commit.png)-->
 
@@ -104,7 +104,7 @@ It is similar to _Load fr Range_ button on Exported Selections window but only f
 At the time of writing this, it is not yet implemented.
 
 ### 1.2.9 ToggleButton - Tables
-<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Exported_Selections.png" width="80%" height="80%"/>
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Exported_Selections.png" width="70%" height="70%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Exported_Selections.png" width="877" height="474"/>-->
 <!--![ListView Exported Selections](images/LV_SRDTTS_Exported_Selections.png)-->
 
