@@ -174,7 +174,7 @@ Double-clicking on this label resets the _Opacity_ to 100%.
 ### 1.2.17 Slider - Opacity
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Opacity_Sample.png" width="70%" height="70%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Opacity_Sample.png" width="946" height="923"/>-->
-![ListView Shapes Select Identify](images/LV_SRDTTS_Opacity_Sample.png)
+<!--![ListView Shapes Select Identify](images/LV_SRDTTS_Opacity_Sample.png)-->
 
 Changes the opacity of the _Townships List_ window and _Selected Items_ listview and treeview.<br>
 Opacity, if set below 51% will cause Red color changes in the labels _Opacity_ and _Opacity%_ to warn the user and to aid in resetting it back to 100%.<br>
