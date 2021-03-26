@@ -73,7 +73,7 @@ The function of this button, is, to turn ON/OFF the ListView's multiselect optio
 
 ### 1.2.5 ToggleButton - PCode
 This button is meant for showing or hiding PCodes associated with each State/Region (SR), District (DT) or Township (TS).\
-[PCodes](http://www.themimu.info/place-codes) are Place Codes, intended for indexing places in Myanmar and maintained and used primarily by Myanmar Information Management Unit <a href="http://themimu.info/" target="_blank" rel="noopener noreferrer">(MIMU)</a>.
+[PCodes](http://www.themimu.info/place-codes) are Place Codes, intended for indexing places in Myanmar and maintained and used primarily by Myanmar Information Management Unit <a href="http://themimu.info/" target="_blank" rel="noopener noreferrer">(MIMU)</a>.\
 I believe that the general/everyday users do not require this field which is the reason I let it be controlled by a toggle button.
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_PCode_Combined.png" width="90%" height="90%"/>
 <!--Myanmar Information Management Unit ([MIMU](http://themimu.info/ target="_blank" rel="noopener noreferrer")).\-->
@@ -85,12 +85,15 @@ however, in the ?4th iteration/incarnation of this project, I realized that this
 And I will probably stop using them if I ever have to rewrite the code later.
 
 ### 1.2.6 CommandButton - Commit
-![ListView Commit](images/LV_SRDTTS_Commit.png)
-In the photo, there are 5 listitems selected but in the Committed Selections window, there are 6 listitems because the first item was already committed before selecting 5 listitems.</br>
-The Commit button was so named, like I said before, for the lack of a better name, at the time of coding.</br>
-In a sense, it commits what's selected in the listview to a new collection (not VBA collection).</br>
-It opens a new window showing committed selections which shows all selected items from the listview, which can be further processed as desired.</br>
-Further info on Committed Selections window shall be discussed in their own section.</br>
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Commit.png" width="90%" height="90%"/>
+<!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Commit.png" width="1040" height="492"/>-->
+<!--![ListView Commit](images/LV_SRDTTS_Commit.png)-->
+In the photo, there are 5 listitems selected but in the Committed Selections window, there are 6 listitems because the first item was already committed before selecting 5 listitems.\
+The Commit button was so named, like I said before, for the lack of a better name, at the time of coding.\
+In a sense, it commits what's selected in the listview to a new collection (not VBA collection).\
+It opens a new window showing committed selections which shows all selected items from the listview, which can be further processed as desired.\
+Further info on Committed Selections window shall be discussed in their own section.
+
 ### 1.2.7 CommandButton - CommitAll
 This button simply commit all 330 townships (in other words, the whole country) into Committed Selection Window for further processing.</br>
 ### 1.2.8 CommandButton - Select from Range
