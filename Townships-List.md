@@ -148,14 +148,14 @@ As can be seen in the photo, some of the shapes were grouped with differing numb
 If and when _Details_ button is turned to ON state, detailed information of the shape corresponding to the selected listitem in the _Townships List_ will get selected in _Shapes Details_ window.<br>
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Identify_Details.png" width="100%" height="100%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Identify_Details.png" width="1492" height="697"/>-->
-![ListView Shapes Identify Details](images/LV_SRDTTS_Identify_Details.png)
+<!--![ListView Shapes Identify Details](images/LV_SRDTTS_Identify_Details.png)-->
 
 If <a href="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/wiki/Townships-List#1214-togglebutton---identify">_Identify_</a> button is also turned ON when _Details_ was ON, the shape corresponding to the selected item:Township in _Townships List_ will be colored green and the _Shapes Details_ window will also show that shape's detailed information.
 
 ### 1.2.14 ToggleButton - Identify
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Select_Identify.png" width="70%" height="70%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Select_Identify.png" width="1489" height="731"/>-->
-![ListView Shapes Select Identify](images/LV_SRDTTS_Select_Identify.png)
+<!--![ListView Shapes Select Identify](images/LV_SRDTTS_Select_Identify.png)-->
 
 Opens the Shapes Details window if not opened yet if and when a shape was selected on the map using mouse.<br>
 This feature is different from the _Identify_ checkbox under the frame _Map_, in that this will allow selection of township shapes in the Map window.<br>
