@@ -135,7 +135,7 @@ Further info on MoveMap window will be available under its own section.
 ### 1.2.12 Frame - Shape
 Only visible after the _Show_ CheckBox under the frame _Map_ was checked.<br>
 Container for the ToggleButtons:
-1. Details
+1. <a href="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/wiki/Townships-List#1213-togglebutton---details" target="_blank" rel="noopener noreferrer">Details</a> 
 2. Identify
 
 ### 1.2.13 ToggleButton - Details
