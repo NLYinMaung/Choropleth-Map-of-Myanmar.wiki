@@ -88,6 +88,7 @@ And I will probably stop using them if I ever have to rewrite the code later.
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Commit.png" width="90%" height="90%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Commit.png" width="1040" height="492"/>-->
 <!--![ListView Commit](images/LV_SRDTTS_Commit.png)-->
+
 In the photo, there are 5 listitems selected but in the Committed Selections window, there are 6 listitems because the first item was already committed before selecting 5 listitems.\
 The Commit button was so named, like I said before, for the lack of a better name, at the time of coding.\
 In a sense, it commits what's selected in the listview to a new collection (not VBA collection).\
