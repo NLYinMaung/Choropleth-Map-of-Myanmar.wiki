@@ -72,6 +72,7 @@ It was a feature meant to help the user easily select townships just by clicking
 The function of this button, is, to turn ON/OFF the ListView's multiselect option and allows using Ctrl+Click or Shift+Click.
 
 ### 1.2.5 ToggleButton - PCode
+[PCodes](http://www.themimu.info/place-codes) are Place Codes, may be intended for indexing places in Myanmar.\
 <!--![ListView PCode](images/LV_SRDTTS_PCode_Combined.png)-->
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_PCode_Combined.png" width="90%" height="90%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_PCode_Combined.png" width="1450" height="655"/>-->
