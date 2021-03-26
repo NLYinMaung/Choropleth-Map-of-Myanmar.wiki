@@ -157,13 +157,15 @@ If <a href="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/wiki/Townshi
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Select_Identify.png" width="1489" height="731"/>-->
 <!--![ListView Shapes Select Identify](images/LV_SRDTTS_Select_Identify.png)-->
 
-Opens the Shapes Details window if not opened yet if and when a shape was selected on the map using mouse.<br>
-This feature is different from the _Identify_ checkbox under the frame _Map_, in that this will allow selection of township shapes in the Map window.<br>
-And if _Identify_ button were turned ON, the corresponding shape's detailed information will be selected in the Shapes Details window.
+Please note here that, _Identify_ button is enabled only if _Select_ checkbox under frame _Map_ was selected.<br>
+Opens the Shapes Details window if not opened yet, and if and when a shape was selected on the map using mouse.<br>
+This feature is different from the _Identify_ checkbox under the frame _Map_, in that this will allow selection of township shapes in the _Map_ window.<br>
+And if _Identify_ button were turned ON, the corresponding shape's detailed information will be selected in the _Shapes Details_ window.
 
 ### 1.2.15 Label - Opacity
-This is just a label acting as a label to identify the following label as Opacity Percent.</br>
+This is just a label acting as a label to identify the following label as Opacity Percent.<br>
 Double-clicking on this label resets the _Opacity_ to 100%.
+
 ### 1.2.16 Label - Opacity %
 This label shows the current opacity % of _SRDTTS_ as set by the opacity slider below it.</br>
 The _Opacity_ set here can be transferred to the _Selected Items_ listview and treeview.</br>
