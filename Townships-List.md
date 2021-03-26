@@ -55,15 +55,18 @@ Information on these windows shall be explained further under their own sections
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_tglbtn_find.png" width="1024" height="468"/>-->
 <!--![ListView Find button](images/LV_SRDTTS_tglbtn_find.png)-->
 
-Find button is meant to be used for finding the name of a township/distrcit/state/region names. But it will also show PCode values if PCode is set to visible and if matched with find keyword.\
+Find button is meant to be used for finding the name of a township/distrcit/state/region.\
+But it will also show PCode values if PCode is set to visible and if matched with find keyword.\
+
 Initially and if there is no keyword in the Find textbox and if the AutoSize togglebutton is set to True, the Find window will be smallest.\
 But it will grow to a certain set size with each increase in keyword length as it was typed and matched. Apparently that behaviour can be suppressed.\
 Further information shall be explained in more detail in their own respective section.
 
 ### 1.2.3 ToggleButton - 1->2,3
-I know that this button caption is cryptic at it's best. But bear with me because choosing button names is harder for me than writing code.</br>
-What this button does, when turned ON, is, it causes the MultiSelect button to be turned ON but Disabled/greyed-out.</br>
-And then,, clicking/selecting a listitem (SRName/DTName) will select all the listsubitems below it.</br>
+I know that this button caption is cryptic at it's best. But bear with me because choosing button names is harder for me than writing code.\
+What this button does, when turned ON, is, it causes the MultiSelect button to be turned ON but Disabled/greyed-out.\
+And then,, clicking/selecting a listitem (SRName/DTName) will select all the listsubitems below it.\
+
 ### 1.2.4 ToggleButton - MultiSelect
 The function of this button, is, it will turn ON/OFF the ListView's multiselect option using Ctrl+Click or Shift+Click.</br>
 ### 1.2.5 ToggleButton - PCode
