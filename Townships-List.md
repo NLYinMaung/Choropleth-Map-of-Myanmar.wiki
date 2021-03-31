@@ -77,6 +77,7 @@ It is a feature meant to help the user easily select townships just by clicking 
 
 ### 1.2.4 ToggleButton - Tree
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_TV.png" width="80%" height="80%"/>
+
 _Tree_ button expands the _Townships List_ window to show the tree/hierarchical relationship between townships and districts and state/regions.\
 It also makes visible a number of buttons to help with the visual aspects of the treeview.<br>
 
