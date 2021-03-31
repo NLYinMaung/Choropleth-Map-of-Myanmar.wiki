@@ -75,6 +75,12 @@ What this button does,
 <li>functionally, allows clicking/selecting a listitem(SRName/DTName) to select all the listsubitems(DTName/TSNames) belonging to it.</li></ul>
 It is a feature meant to help the user easily select townships just by clicking the one item above in its hierarchy.
 
+### 1.2.4 ToggleButton - Tree
+<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_TV.png" width="80%" height="80%"/>
+_Tree_ button expands the _Townships List_ window to show the tree/hierarchical relationship between townships and districts and state/regions.\
+It also makes visible a number of buttons to help with the visual aspects of the treeview.<br>
+
+
 ### 1.2.4 ToggleButton - MultiSelect
 The function of this button, is, to turn ON/OFF the ListView's multiselect option and allows using Ctrl+Click or Shift+Click thus enabling selection of multiple listitems.
 
@@ -104,14 +110,14 @@ In the photo, there are 5 listitems selected but in the Committed Selections win
 Further info on Committed Selections window shall be discussed in their own section.
 
 ### 1.2.7 CommandButton - CommitAll
-This button simply commit all 330 townships (in other words, the whole country) into Committed Selection Window for further processing.
+This button simply commit all 330 townships(in other words, the whole country) into Committed Selection Window for further processing.
 
 ### 1.2.8 CommandButton - Select from Range
 This button was meant to allow selection of listitems in the listview based on a selection made on a worksheet range.\
 It is similar to _Load fr Range_ button on Exported Selections window but only for selection purposes without actually loading the WorkSheet range data into the Committed Selections window.\
-At the time of writing this, it is not yet implemented.
+At the time of writing this wiki, it is not yet implemented.
 
-### 1.2.9 ToggleButton - Tables
+### 1.2.9 ToggleButton - Tables aka Exported Selections
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Exported_Selections.png" width="70%" height="70%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Exported_Selections.png" width="877" height="474"/>-->
 <!--![ListView Exported Selections](images/LV_SRDTTS_Exported_Selections.png)-->
@@ -120,7 +126,7 @@ This button was named as _Tables_ because it shows the list of _Tables_ in the W
 Further info on the _Exported Selections_ window shall be presented in its own section.
 
 ### 1.2.10 Frame - Map
-This frame was there for a place holder for the following 3 CheckBoxes.<br>
+This frame was there to be a place holder for the following 3 CheckBoxes.<br>
 1. <b>Show</b><br>
   -Changes the visibility of the map and enables/disables the remaining 2 CheckBoxes.<br>
   -Also changes the visibility of _MoveMap_ button and the frame _Shape_ - containing _Details_ and _Identify_ buttons with the latter still disabled until the _Select_ CheckBox was checked.<br>
