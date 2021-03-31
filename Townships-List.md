@@ -98,7 +98,7 @@ Thus I shall probably stop using them if I ever have to rewrite the code later.
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Commit.png" width="1040" height="492"/>-->
 <!--![ListView Commit](images/LV_SRDTTS_Commit.png)-->
 
-The Commit button was so named, like I said before, for the lack of a better name, at the time of coding.\
+The Commit button was so named, like before, for the lack of a better name, at the time of coding.\
 In a sense, it commits what's selected in the township list to a new collection (not a VBA collection type).\
 It opens a new window showing committed selections which shows all selected items from the listview, which can be further processed as per user desire.\
 In the photo, there are 5 listitems selected but in the Committed Selections window, there are 6 listitems because the first item was already committed before selecting 5 listitems.\
