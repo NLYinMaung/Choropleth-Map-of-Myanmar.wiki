@@ -80,7 +80,7 @@ The function of this button, is, to turn ON/OFF the ListView's multiselect optio
 
 ### 1.2.5 ToggleButton - PCode
 <!--[PCodes](http://www.themimu.info/place-codes)-->
-This button is meant for showing or hiding PCodes associated with each State/Region(SR), District(DT) or Township(TS).
+This button is meant for showing or hiding PCodes associated with each State/Region(SR), District(DT) or Township(TS).\
 <a href="http://www.themimu.info/place-codes" target="_blank" rel="noopener noreferrer">PCodes</a> are Place Codes, intended for indexing places in Myanmar and maintained and used primarily by the <a href="http://themimu.info/" target="_blank" rel="noopener noreferrer">MIMU</a>.
 
 I believe that the general/everyday users do not require this field which is the reason it was set to be controlled by a toggle button.
