@@ -47,7 +47,7 @@ Counting from top,
 <ul>
   <li>the first one allows transfer of _Opacity_ settings to _Selected Items_ window on the right.</li>
   <li>the middle one allows transfer of _Opacity_ settings to _Selected Items_ window at the bottom.</li>
-  <li>the last one changes color if active and will transfer _Opacity_ settings to both the other 2 windows at the same time.</li>
+  <li>the last one changes color like a toggle and will transfer _Opacity_ settings to both the other 2 windows at the same time and in real time.</li>
 </ul>
 <!-- ![ListView with selecteditem](images/LV_SRDTTS_selectedlistitems_lvandtv.png) -->
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_selectedlistitems_lvandtv.png" width="974" height="910"/>-->
