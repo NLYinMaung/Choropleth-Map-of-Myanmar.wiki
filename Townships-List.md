@@ -72,7 +72,7 @@ I know that this button's caption is cryptic at its best. But bear with me as ch
 What this button does,
 <ul><li> visually, when turned ON, is, it causes the <i>MultiSelect</i> button to be turned ON if not, then set it disabled/greyed-out, to set <i>MultiSelect</i> property of the Listview to a fixed ON state.</li>
 <br>And then, 
-<li>functionally, allows clicking/selecting a listitem(SRName/DTName) to select all the listsubitems(TSNames) belonging to it.</li></ul>
+<li>functionally, allows clicking/selecting a listitem(SRName/DTName) to select all the listsubitems(DTName/TSNames) belonging to it.</li></ul>
 It was a feature meant to help the user easily select townships just by clicking the one item above in its hierarchy.
 
 ### 1.2.4 ToggleButton - MultiSelect
