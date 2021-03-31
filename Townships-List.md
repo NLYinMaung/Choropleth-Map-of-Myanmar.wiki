@@ -61,9 +61,9 @@ Information on these windows shall be explained further under their own sections
 <!--![ListView Find button](images/LV_SRDTTS_tglbtn_find.png)-->
 
 Find button is meant to be used for finding the name of a township/distrcit/state/region.\
-But it will also show PCode values if PCode is set to visible and if matched with find keyword.\
+But it will also show PCode values if PCode is set to visible and if matched with find keyword.
 
-Initially and if there is no keyword in the Find textbox and if the AutoSize togglebutton is set to True, the Find window will be smallest.\
+Initially and if there is no keyword in the _Find_ textbox and if the _AutoSize_ togglebutton is set to True, the _Find_ window will be smallest.\
 But it will grow to a certain set size with each increase in keyword length as it was typed and matched. Apparently that behaviour can be suppressed.\
 Further information shall be explained in more detail in their own respective section.
 
