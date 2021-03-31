@@ -1,8 +1,8 @@
 # 1. Townships List
 This window is designated to be the Main window in using this map tool.\
-The sequence of user actions is imagined to follow each window which can be opened from this window.\
+The sequence of user actions is imagined to follow each window which can be opened from this main window.\
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/action_flow.png" width="90%" height="90%"/><br>
-First, user opens this _Townships List_ window. Then select the township(s) that they want to work with.\
+First, user opens the _Townships List_ window. Then select the township(s) that they want to work with.\
 Then they commit these selected townships into _Committed Selections_ window, in which they can modify the list further.\
 <br>
 After these selected townships were committed to a list, they can be exported onto the WorkSheet as a table, with or without saving to a list under a user-defined name. This _Save_ selection as a list may be implemented in the release version.\
@@ -11,7 +11,7 @@ Then the user can fill up each township's data beside a corresponding township c
 After that, this filled-up table can be imported back using the _Import_ button on _Exported Tables_ window.\
 <br>
 Once, _Import_ is successful, the selected township shapes will be colored based on the data entered into WorkSheet table.\
-In the relase version, the user might be allowed to change the assigned colors though it is not guaranteed.
+In the relase version, the user might be allowed to change the assigned colors like hue, saturation & lightness, though this feature is not guaranteed.
 
 ## 1.1. Basic Information
 Currently, this window can be called up using the shortcut key _<b>F12</b>_.\
