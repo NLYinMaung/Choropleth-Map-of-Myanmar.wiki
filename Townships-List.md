@@ -90,18 +90,18 @@ I believe that the general/everyday users do not require this field which is the
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_PCode_Combined.png" width="1450" height="655"/>-->
 
 When I started coding this project, I thought they are important and necessary as Unique Primary Keys,\
-however, in the ?4th iteration/incarnation of this project, I realized that this is not true.\
-And I will probably stop using them if I ever have to rewrite the code later.
+however, after the ?4th iteration/incarnation of this project, I realized that this is not entirely true.\
+Thus I shall probably stop using them if I ever have to rewrite the code later.
 
 ### 1.2.6 CommandButton - Commit
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Commit.png" width="80%" height="80%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Commit.png" width="1040" height="492"/>-->
 <!--![ListView Commit](images/LV_SRDTTS_Commit.png)-->
 
-In the photo, there are 5 listitems selected but in the Committed Selections window, there are 6 listitems because the first item was already committed before selecting 5 listitems.\
 The Commit button was so named, like I said before, for the lack of a better name, at the time of coding.\
 In a sense, it commits what's selected in the township list to a new collection (not a VBA collection type).\
 It opens a new window showing committed selections which shows all selected items from the listview, which can be further processed as per user desire.\
+In the photo, there are 5 listitems selected but in the Committed Selections window, there are 6 listitems because the first item was already committed before selecting 5 listitems.\
 Further info on Committed Selections window shall be discussed in their own section.
 
 ### 1.2.7 CommandButton - CommitAll
