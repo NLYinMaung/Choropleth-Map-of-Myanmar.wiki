@@ -37,12 +37,12 @@ Future increase or decrease in numbers or inclusion of sub-townships/towns may o
 
 Selecting a listitem triggers automatic opening of 2 windows:
   - 1 showing a listview of currently selected listitem(s) and 
-  - 1 showing a treeview the hierarchical view of currently selected listitem(s).
+  - 1 showing a treeview emphasizing the hierarchy of currently selected listitem(s).
 
 Both these windows are sticky to the _Townships List_ window and will go with it to any location and can switch each other's place at the right or at the bottom of the Main window.\
-The option to turn on/off this auto-opening windows and/or selecting which window to open may be included in the release version.
+The option to turn on/off this auto-opening windows and/or selecting which window to open may be included in the Release version.
 
-Once the 2 _Selected Items_ windows are visible, _*a*_ special clickable label will appear between _Opacity_ label and _SR_ label and _*another 2*_ between _Opacity%_ and _DT_ labels.\
+Once the 2 _Selected Items_ windows are visible, _*a*_ special clickable label will appear between _Opacity_ label and _SR_ label and _*another 2*_ between _Opacity%_ and _DT_ labels, on the Main/_Townships List_ window.\
 Counting from top,
 <ul>
   <li>the first one allows transfer of _Opacity_ settings to _Selected Items_ window on the right.</li>
