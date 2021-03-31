@@ -42,7 +42,7 @@ Selecting a listitem triggers automatic opening of 2 windows:
 Both these windows are sticky to the _Townships List_ window and will go with it to any location and can switch each other's place at the right or at the bottom of the Main window.\
 The option to turn on/off this auto-opening windows and/or selecting which window to open may be included in the Release version.
 
-Once the 2 _Selected Items_ windows are visible, _*a*_ special clickable label will appear between _Opacity_ label and _SR_ label and _*another 2*_ between _Opacity%_ and _DT_ labels, on the Main/_Townships List_ window.\
+Once the 2 _Selected Items_ windows are visible, _*a*_ special clickable label will appear between _Opacity_ label and _SR_ label and _*another 2*_ between _Opacity%_ and _DT_ labels, on the Main/_Townships List_/*SRDTTS* window.\
 Counting from top,
 <ul>
   <li>the first one allows transfer of _Opacity_ settings to _Selected Items_ window on the right.</li>
