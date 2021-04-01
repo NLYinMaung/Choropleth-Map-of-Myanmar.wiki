@@ -79,13 +79,34 @@ It is a feature meant to help the user easily select townships just by clicking 
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_TV.png" width="80%" height="80%"/>
 
 _Tree_ button expands the _Townships List_ window to show the tree/hierarchical relationship between townships and districts and state/regions.\
-It also makes visible a number of buttons to help with the visual aspects of the treeview.<br>
+It also makes visible a number of buttons to help with the visual aspects of the treeview.
 
+### 1.2.4.1 ToggleButton - Serial
+This button hides/shows the serial numbers in front of the nodes in the TreeView.<br>
+The _Serial_ numbers were meant to help with the count of Districts/Townships under each State/Region.
 
-### 1.2.4 ToggleButton - MultiSelect
+### 1.2.4.2 ToggleButton - PCode
+This button functions the same as [PCode](https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/wiki/Townships-List#125-togglebutton---pcode).<br>
+It just shows or hide the PCode associated with each place name in this map tool.
+
+### 1.2.4.3 Label - Name
+This label is just to let the user know the ordered location of treeview node's name aka placename in the caption of the node like SerialNumber.PCode.Name or SerialNumber.Name.PCode which can be switch upon double-clicking the label.<br>
+This feature was added because to some users who care about visual appeal, since placing the PCode in front of the place name may arrange the captions better as the PCodes have a fixed width compared to place-name-lengths.
+
+### 1.2.4.4 ToggleButton - Sums
+_Sums_ button was meant to be used to show/hide the count/sum of lower structures under each administrative division.<br>
+It was set to be controlled using a toggle because showing this information may be a nuisance to some users.
+
+### 1.2.4.5 ToggleButton - ExpandAll
+This button determins whether all the treeview nodes or only the selected one(s) will be expanded or not.
+
+### 1.2.4.6 Labels - SR/DT/TS and related labels
+These labels function like [those Labels](https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/wiki/Townships-List#1219-labels---shpnameshpgrped-and-corresponding-2-labels).
+
+### 1.2.5 ToggleButton - MultiSelect
 The function of this button, is, to turn ON/OFF the ListView's multiselect option and allows using Ctrl+Click or Shift+Click thus enabling selection of multiple listitems.
 
-### 1.2.5 ToggleButton - PCode
+### 1.2.6 ToggleButton - PCode
 <!--[PCodes](http://www.themimu.info/place-codes)-->
 This button is meant for showing or hiding PCodes associated with each State/Region(SR), District(DT) or Township(TS).\
 <a href="http://www.themimu.info/place-codes" target="_blank" rel="noopener noreferrer">PCodes</a> are Place Codes, intended for indexing places in Myanmar and maintained and used primarily by the <a href="http://themimu.info/" target="_blank" rel="noopener noreferrer">MIMU</a>.
@@ -100,7 +121,7 @@ When I started coding this project, I thought they are important and necessary a
 however, after the ?4th iteration/incarnation of this project, I realized that this is not entirely true.\
 Thus I shall probably stop using them if I ever have to rewrite the code later.
 
-### 1.2.6 CommandButton - Commit
+### 1.2.7 CommandButton - Commit
 The <i>Commit</i> button was so named, like before, for lack of a better name, at the time of coding.\
 In a sense, it commits what's selected in the township list to a new collection (not a VBA collection type).\
 It opens a new window showing <i>Committed Selections</i> which shows all selected items from the listview, which can be further processed as per user desire.\
@@ -110,15 +131,15 @@ It opens a new window showing <i>Committed Selections</i> which shows all select
 In the photo, there are 5 listitems selected but in the Committed Selections window, there are 6 listitems because the first item was already committed before selecting 5 listitems.\
 Further info on Committed Selections window shall be discussed in their own section.
 
-### 1.2.7 CommandButton - CommitAll
+### 1.2.8 CommandButton - CommitAll
 This button simply commit all 330 townships(in other words, the whole country) into Committed Selection Window for further processing.
 
-### 1.2.8 CommandButton - Select from Range
+### 1.2.9 CommandButton - Select from Range
 This button was meant to allow selection of listitems in the listview based on a selection made on a worksheet range.\
 It is similar to _Load fr Range_ button on Exported Selections window but only for selection purposes without actually loading the WorkSheet range data into the Committed Selections window.\
 At the time of writing this wiki, it is not yet implemented.
 
-### 1.2.9 ToggleButton - Tables
+### 1.2.10 ToggleButton - Tables
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Exported_Selections.png" width="70%" height="70%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Exported_Selections.png" width="877" height="474"/>-->
 <!--![ListView Exported Selections](images/LV_SRDTTS_Exported_Selections.png)-->
@@ -126,7 +147,7 @@ At the time of writing this wiki, it is not yet implemented.
 This button was named as _Tables_ because it shows the _Exported Selections_ window which contains the list of _Tables_ in the WorkSheet Ranges that were exported from the _<b>EXPORT</b>_ button under the frame _toSheet_ on _[Committed Selections](https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/wiki/Townships-List#126-commandbutton---commit)_ window.<br>
 Further info on the _Exported Selections_ window shall be presented in its own section.
 
-### 1.2.10 Frame - Map
+### 1.2.11 Frame - Map
 This frame was there to be a place holder for the following 3 CheckBoxes.<br>
 1. <b>Show</b><br>
   -Changes the visibility of the map and enables/disables the remaining 2 CheckBoxes.<br>
@@ -138,7 +159,7 @@ This frame was there to be a place holder for the following 3 CheckBoxes.<br>
   -Allows a single map shape to be selected.<br>
   -Also enables the _Identify_ Toggle Button.
 
-### 1.2.11 ToggleButton - MoveMap
+### 1.2.12 ToggleButton - MoveMap
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MoveMap.png" width="60%" height="60%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MoveMap.png" width="808" height="715"/>-->
 <!--![ListView Shapes Details](images/LV_SRDTTS_MoveMap.png)-->
@@ -147,13 +168,13 @@ This button is not visible unless the _Show_ CheckBox under the frame _Map_ was 
 Shows the _MoveMap_ window which can be used to move the Map window around the screen as the _Map_ was locked down under normal user conditions to prevent accidental changes to map shapes.<br>
 Further info on _MoveMap_ window shall be available under its own section.
 
-### 1.2.12 Frame - Shape
+### 1.2.13 Frame - Shape
 Only visible after the _Show_ CheckBox under the frame _Map_ was checked.<br>
 Container for the ToggleButtons:
 1. <a href="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/wiki/Townships-List#1213-togglebutton---details" target="_blank" rel="noopener noreferrer">Details</a> 
 2. <a href="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/wiki/Townships-List#1214-togglebutton---identify" target="_blank" rel="noopener noreferrer">Identify</a> 
 
-### 1.2.13 ToggleButton - Details
+### 1.2.14 ToggleButton - Details
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Shapes_Details.png" width="90%" height="90%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Shapes_Details.png" width="1165" height="481"/>-->
 <!--![ListView Shapes Details](images/LV_SRDTTS_Shapes_Details.png)-->
@@ -167,7 +188,7 @@ If and when _Details_ button is turned to ON state, detailed information of the 
 
 If <a href="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/wiki/Townships-List#1214-togglebutton---identify">_Identify_</a> button is also turned ON when _Details_ was ON, the shape corresponding to the selected item:Township in _Townships List_ will be colored green and the _Shapes Details_ window will also show that shape's detailed information.
 
-### 1.2.14 ToggleButton - Identify
+### 1.2.15 ToggleButton - Identify
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Select_Identify.png" width="100%" height="100%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Select_Identify.png" width="1489" height="731"/>-->
 <!--![ListView Shapes Select Identify](images/LV_SRDTTS_Select_Identify.png)-->
@@ -177,16 +198,16 @@ Opens the Shapes Details window if not opened yet, and if and when a shape was s
 This feature is different from the _Identify_ checkbox under the frame _Map_, in that this will allow selection of township shapes in the _Map_ window.<br>
 And if _Identify_ button were turned ON, the corresponding shape's detailed information will be selected in the _Shapes Details_ window.
 
-### 1.2.15 Label - Opacity
+### 1.2.16 Label - Opacity
 This is just a label to identify the following label as Opacity Percent.<br>
 Double-clicking on this label resets the _Opacity_ to 100%.
 
-### 1.2.16 Label - Opacity %
+### 1.2.17 Label - Opacity %
 This label shows the current opacity % of _Townships List_ as set by the opacity slider below it.<br>
 The _Opacity_ set here can be transferred to the _Selected Items_ listview and treeview.<br>
 Double-clicking on this label resets the _Opacity_ to 100%.
 
-### 1.2.17 Slider - Opacity
+### 1.2.18 Slider - Opacity
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Opacity_Sample.png" width="60%" height="60%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Opacity_Sample.png" width="946" height="923"/>-->
 <!--![ListView Shapes Select Identify](images/LV_SRDTTS_Opacity_Sample.png)-->
@@ -196,11 +217,11 @@ _Opacity_, if set below 51%, will cause red color changes in the labels _Opacity
 As a side note, attached image also shows that the _PCode_ was selected to be shown on the _Selected Items_ window.<br>
 Even though the idea of semi-opaque windows may seem gimmicky to some, it was meant as a feature to help check the data with map shapes to improve user experience if the _Map_ covers some areas of the WorkSheet underneath.
 
-### 1.2.18 Labels - SR/DT/TS and corresponding 3 labels
+### 1.2.19 Labels - SR/DT/TS and corresponding 3 labels
 These labels show how many townships/districts/state/regions were selected in the listview.<br>
 Unless _MultiSelect_ is turned on, they will show the names but once _MultiSelect_ is ON, they will show only the counts of the selected townships/districts/state/region.
 
-### 1.2.19 Labels - shpName=/shpGRPed and corresponding 2 labels
+### 1.2.20 Labels - shpName=/shpGRPed and corresponding 2 labels
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_PCode_NoShapesDetails.png" width="60%" height="60%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_MouseOver_PCode_NoShapesDetails.png" width="854" height="716"/>-->
 <!-- ![ListView Shapes MouseOver NoShapesDetails](images/LV_SRDTTS_MouseOver_PCode_NoShapesDetails.png) -->
