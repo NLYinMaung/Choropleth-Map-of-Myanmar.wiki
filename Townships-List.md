@@ -118,12 +118,12 @@ This button was meant to allow selection of listitems in the listview based on a
 It is similar to _Load fr Range_ button on Exported Selections window but only for selection purposes without actually loading the WorkSheet range data into the Committed Selections window.\
 At the time of writing this wiki, it is not yet implemented.
 
-### 1.2.9 ToggleButton - Tables aka Exported Selections
+### 1.2.9 ToggleButton - Tables
 <img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Exported_Selections.png" width="70%" height="70%"/>
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Exported_Selections.png" width="877" height="474"/>-->
 <!--![ListView Exported Selections](images/LV_SRDTTS_Exported_Selections.png)-->
 
-This button was named as _Tables_ because it shows the list of _Tables_ in the WorkSheet Ranges that were exported from the _<b>EXPORT</b>_ button under the frame _toSheet_ on _[Committed Selections](https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/wiki/Townships-List#126-commandbutton---commit)_ window.<br>
+This button was named as _Tables_ because it shows the list of _Tables_ aka _Exported Selections_ window in the WorkSheet Ranges that were exported from the _<b>EXPORT</b>_ button under the frame _toSheet_ on _[Committed Selections](https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/wiki/Townships-List#126-commandbutton---commit)_ window.<br>
 Further info on the _Exported Selections_ window shall be presented in its own section.
 
 ### 1.2.10 Frame - Map
