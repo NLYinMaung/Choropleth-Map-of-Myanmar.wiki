@@ -123,7 +123,7 @@ At the time of writing this wiki, it is not yet implemented.
 <!--<img src="https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/blob/main/images/LV_SRDTTS_Exported_Selections.png" width="877" height="474"/>-->
 <!--![ListView Exported Selections](images/LV_SRDTTS_Exported_Selections.png)-->
 
-This button was named as _Tables_ because it shows the list of _Tables_ aka _Exported Selections_ window in the WorkSheet Ranges that were exported from the _<b>EXPORT</b>_ button under the frame _toSheet_ on _[Committed Selections](https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/wiki/Townships-List#126-commandbutton---commit)_ window.<br>
+This button was named as _Tables_ because it shows the _Exported Selections_ window which contains the list of _Tables_ in the WorkSheet Ranges that were exported from the _<b>EXPORT</b>_ button under the frame _toSheet_ on _[Committed Selections](https://github.com/NLYinMaung/Choropleth-Map-of-Myanmar/wiki/Townships-List#126-commandbutton---commit)_ window.<br>
 Further info on the _Exported Selections_ window shall be presented in its own section.
 
 ### 1.2.10 Frame - Map
